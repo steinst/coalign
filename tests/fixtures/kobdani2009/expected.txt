@@ -1,0 +1,11 @@
+# Expected links for the Kobdani et al. 2009 worked example (M.tsv), positions 0-based source(English)-target(German).
+# Verified with an independent Python implementation on 2026-11-19.
+#
+# 2D normalisation of M.tsv reproduces D.tsv to within 0.65 (paper scale 0-100); the residual comes
+# only from M being printed with 2 decimals (largest in the rows "order" and "business", whose sums are < 1).
+# Tolerance for the test: |D - D.tsv| <= 0.7 everywhere (0-100 scale), and <= 0.1 for cells whose row and column sums are both >= 2.
+#
+# Max-theta linking (strict >), any theta in [0, 21.4] on the 0-100 scale (Table 4, bold cells):
+max_theta 0-0 0-2 1-1 2-3 3-4 4-5 5-3 6-6 7-7 8-6 9-7 10-8
+# Competitive linking on the raw matrix M (Table 5, bold cells):
+competitive 0-0 1-1 2-2 3-4 4-5 5-3 6-6 9-7 10-8

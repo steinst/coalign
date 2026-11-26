@@ -1,0 +1,16 @@
+la maison est petite
+la maison est rouge
+une petite maison
+la voiture rouge est grande
+la voiture est petite
+une grande voiture
+le chien voit la maison
+le chien voit une voiture
+un chien est petit
+le grand chien est rouge
+le chat voit le chien
+un chat est rouge
+le chat est petit
+la grande maison est rouge
+une voiture rouge
+le petit chat voit un grand chien

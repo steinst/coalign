@@ -1,0 +1,54 @@
+# Builds the abi3 wheels (one per platform, Python >= 3.9) and the source distribution, tests a
+# wheel on each platform, and keeps the files as workflow artifacts. It never publishes: uploading
+# to PyPI is a manual decision.
+name: Wheels
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+jobs:
+  wheels:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-latest, target: x86_64, manylinux: auto}
+          - {os: ubuntu-24.04-arm, target: aarch64, manylinux: auto}
+          - {os: macos-15-intel, target: x86_64}
+          - {os: macos-15, target: aarch64}
+          - {os: windows-latest, target: x64}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: PyO3/maturin-action@v1
+        with:
+          target: ${{ matrix.target }}
+          manylinux: ${{ matrix.manylinux }}
+          args: --release --out dist
+      - name: Test the wheel
+        shell: bash
+        run: |
+          python -m venv test-env
+          . test-env/bin/activate 2>/dev/null || . test-env/Scripts/activate
+          pip install pytest
+          pip install --no-index --find-links dist coalign
+          python -m pytest -q tests/python/test_model_v1.py tests/python/test_api_frozen.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wheels-${{ matrix.os }}-${{ matrix.target }}
+          path: dist
+  sdist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: PyO3/maturin-action@v1
+        with:
+          command: sdist
+          args: --out dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sdist
+          path: dist

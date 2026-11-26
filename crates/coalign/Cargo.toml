@@ -1,0 +1,26 @@
+[package]
+name = "coalign"
+description = "Association-based statistical word aligner (2D-Linking, greedy and submodular link selection)"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[features]
+default = ["glossary", "morph"]
+# Optional resources: a bilingual glossary (needs the morphology interface, because
+# glossary entries are lemmas) and morphology (BÍN lemmas, English suffix rules, Morfessor).
+glossary = ["morph"]
+morph = []
+
+[dependencies]
+swa-common = { path = "../swa-common" }
+clap = { version = "4.6.8", features = ["derive"] }
+rayon = "1.12.0"
+rustc-hash = "2.1.3"
+
+[dev-dependencies]
+proptest = "1"
+tempfile = "3.27.0"

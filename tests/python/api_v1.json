@@ -1,0 +1,90 @@
+{
+ "Alignments": {
+  "class": {
+   "__getitem__": "(self, key, /)",
+   "__iter__": "(self, /)",
+   "__len__": "(self, /)",
+   "pharaoh": "(self, /, i)",
+   "to_list": "(self, /)",
+   "write": "(self, /, path)"
+  }
+ },
+ "Link": {
+  "alias": "tuple[int, int]"
+ },
+ "METHODS": {
+  "value": [
+   "intersection",
+   "union",
+   "grow-diag",
+   "grow-diag-final",
+   "grow-diag-final-and"
+  ]
+ },
+ "METRICS": {
+  "value": [
+   "mi",
+   "mi-pos",
+   "dice",
+   "ppmi",
+   "llr-pos"
+  ]
+ },
+ "Model": {
+  "class": {
+   "align": "(self, src: 'Sentence', tgt: 'Sentence', symmetrize: 'str | None' = None, direction: 'str | None' = None, *, metric: 'str | None' = None, normalize: 'bool | None' = None, solver: 'str | None' = None, theta: 'float | None' = None, candidates: 'str | None' = None, src_fertility: 'int | None' = None, tgt_fertility: 'int | None' = None, budget: 'float | None' = None, penalty: 'float | None' = None, alpha: 'float | None' = None, lam: 'float | None' = None, lazy: 'bool | None' = None, weights: 'str | None' = None, word_caps: 'str | None' = None, granularity: 'str | None' = None, projection: 'str | None' = None, hybrid: 'str | None' = None, max_units: 'int | None' = None, unit_symmetrize: 'str | None' = None, min_piece_chars: 'int | None' = None, affix_cap: 'float | None' = None, token_select: 'str | None' = None, max_states: 'int | None' = None, llr_cutoff: 'float | None' = None, positional: 'bool | None' = None, ties: 'str | None' = None, feedback: 'str | None' = None, fb_solver: 'str | None' = None, fb_theta: 'float | None' = None, fb_normalize: 'bool | None' = None, fb_from: 'str | None' = None, first_token_select: 'str | None' = None, diag_prior: 'float | None' = None, fitness: 'str | Sequence[str] | None' = None, loglinear: 'str | None' = None, classes: 'Sequence[str | os.PathLike[str]] | None' = None, vote_links: 'Sequence[str | os.PathLike[str]] | None' = None, signal_links: 'str | os.PathLike[str] | None' = None, stem: 'str | None' = None, stem_k: 'float | None' = None, stem_safe: 'float | None' = None, stem_safe_links: 'str | os.PathLike[str] | None' = None, feedback_links: 'str | os.PathLike[str] | None' = None, feedback_corpus: 'Sequence[str | os.PathLike[str]] | None' = None, spans: 'str | None' = None, span_links: 'str | os.PathLike[str] | None' = None, span_from_words: 'bool | None' = None, span_theta: 'float | None' = None, span_weight: 'float | None' = None, span_null: 'float | None' = None, span_solver: 'str | None' = None, span_stem: 'str | None' = None, span_exact_max: 'int | None' = None) -> 'list[Link]'",
+   "align_many": "(self, src: 'TextSource', tgt: 'TextSource', symmetrize: 'str | None' = None, direction: 'str | None' = None, threads: 'int' = 0, *, metric: 'str | None' = None, normalize: 'bool | None' = None, solver: 'str | None' = None, theta: 'float | None' = None, candidates: 'str | None' = None, src_fertility: 'int | None' = None, tgt_fertility: 'int | None' = None, budget: 'float | None' = None, penalty: 'float | None' = None, alpha: 'float | None' = None, lam: 'float | None' = None, lazy: 'bool | None' = None, weights: 'str | None' = None, word_caps: 'str | None' = None, granularity: 'str | None' = None, projection: 'str | None' = None, hybrid: 'str | None' = None, max_units: 'int | None' = None, unit_symmetrize: 'str | None' = None, min_piece_chars: 'int | None' = None, affix_cap: 'float | None' = None, token_select: 'str | None' = None, max_states: 'int | None' = None, llr_cutoff: 'float | None' = None, positional: 'bool | None' = None, ties: 'str | None' = None, feedback: 'str | None' = None, fb_solver: 'str | None' = None, fb_theta: 'float | None' = None, fb_normalize: 'bool | None' = None, fb_from: 'str | None' = None, first_token_select: 'str | None' = None, diag_prior: 'float | None' = None, fitness: 'str | Sequence[str] | None' = None, loglinear: 'str | None' = None, classes: 'Sequence[str | os.PathLike[str]] | None' = None, vote_links: 'Sequence[str | os.PathLike[str]] | None' = None, signal_links: 'str | os.PathLike[str] | None' = None, stem: 'str | None' = None, stem_k: 'float | None' = None, stem_safe: 'float | None' = None, stem_safe_links: 'str | os.PathLike[str] | None' = None, feedback_links: 'str | os.PathLike[str] | None' = None, feedback_corpus: 'Sequence[str | os.PathLike[str]] | None' = None, spans: 'str | None' = None, span_links: 'str | os.PathLike[str] | None' = None, span_from_words: 'bool | None' = None, span_theta: 'float | None' = None, span_weight: 'float | None' = None, span_null: 'float | None' = None, span_solver: 'str | None' = None, span_stem: 'str | None' = None, span_exact_max: 'int | None' = None) -> 'Alignments'",
+   "alignments": "(self, symmetrize: 'str | None' = None, direction: 'str | None' = None, *, metric: 'str | None' = None, normalize: 'bool | None' = None, solver: 'str | None' = None, theta: 'float | None' = None, candidates: 'str | None' = None, src_fertility: 'int | None' = None, tgt_fertility: 'int | None' = None, budget: 'float | None' = None, penalty: 'float | None' = None, alpha: 'float | None' = None, lam: 'float | None' = None, lazy: 'bool | None' = None, weights: 'str | None' = None, word_caps: 'str | None' = None, granularity: 'str | None' = None, projection: 'str | None' = None, hybrid: 'str | None' = None, max_units: 'int | None' = None, unit_symmetrize: 'str | None' = None, min_piece_chars: 'int | None' = None, affix_cap: 'float | None' = None, token_select: 'str | None' = None, max_states: 'int | None' = None, llr_cutoff: 'float | None' = None, positional: 'bool | None' = None, ties: 'str | None' = None, feedback: 'str | None' = None, fb_solver: 'str | None' = None, fb_theta: 'float | None' = None, fb_normalize: 'bool | None' = None, fb_from: 'str | None' = None, first_token_select: 'str | None' = None, diag_prior: 'float | None' = None) -> 'Alignments'",
+   "corpus_stats": "property",
+   "default_granularity": "property",
+   "default_projection": "property",
+   "directions": "property",
+   "granularities": "property",
+   "has_training_alignments": "property",
+   "load": "classmethod",
+   "save": "(self, path: 'str | os.PathLike[str]') -> 'None'",
+   "scheme": "property",
+   "src_vocab_size": "property",
+   "tgt_vocab_size": "property",
+   "write_alignments": "(self, path: 'str | os.PathLike[str]', format: 'str' = 'pharaoh', symmetrize: 'str | None' = None, direction: 'str | None' = None, *, metric: 'str | None' = None, normalize: 'bool | None' = None, solver: 'str | None' = None, theta: 'float | None' = None, candidates: 'str | None' = None, src_fertility: 'int | None' = None, tgt_fertility: 'int | None' = None, budget: 'float | None' = None, penalty: 'float | None' = None, alpha: 'float | None' = None, lam: 'float | None' = None, lazy: 'bool | None' = None, weights: 'str | None' = None, word_caps: 'str | None' = None, granularity: 'str | None' = None, projection: 'str | None' = None, hybrid: 'str | None' = None, max_units: 'int | None' = None, unit_symmetrize: 'str | None' = None, min_piece_chars: 'int | None' = None, affix_cap: 'float | None' = None, token_select: 'str | None' = None, max_states: 'int | None' = None, llr_cutoff: 'float | None' = None, positional: 'bool | None' = None, ties: 'str | None' = None, feedback: 'str | None' = None, fb_solver: 'str | None' = None, fb_theta: 'float | None' = None, fb_normalize: 'bool | None' = None, fb_from: 'str | None' = None, first_token_select: 'str | None' = None, diag_prior: 'float | None' = None) -> 'None'"
+  }
+ },
+ "Progress": {
+  "class": {
+   "<fields>": "direction: str | None, phase: str, iteration: int, iterations: int, perplexity: float, seconds: float, message: str | None",
+   "message": "NoneType"
+  }
+ },
+ "SOLVERS": {
+  "value": [
+   "max-theta",
+   "threshold-all",
+   "greedy",
+   "moore"
+  ]
+ },
+ "__version__": {
+  "value": "'0.1.0'"
+ },
+ "default_pipeline": {
+  "function": "() -> 'dict[str, object]'"
+ },
+ "parse_pharaoh": {
+  "function": "(line: 'str') -> 'list[Link]'"
+ },
+ "spans_apply": {
+  "function": "(merges: 'str', src: 'str | os.PathLike[str]', tgt: 'str | os.PathLike[str]', output: 'str', *, stem: 'str | None' = None, threads: 'int' = 0) -> 'None'"
+ },
+ "spans_learn": {
+  "function": "(src: 'str | os.PathLike[str]', tgt: 'str | os.PathLike[str]', output: 'str', *, merges: 'int | tuple[int, int]' = 1000, batch: 'int' = 0, min_count: 'int' = 2, max_words: 'int' = 4, npmi: 'float | None' = None, entropy: 'float | None' = None, link_rate: 'float | None' = None, links: 'str | os.PathLike[str] | None' = None, stem: 'str | None' = None, threads: 'int' = 0) -> 'None'"
+ },
+ "symmetrize": {
+  "function": "(fwd: 'Sequence[Link]', inv: 'Sequence[Link]', src_len: 'int', tgt_len: 'int', method: 'str' = 'grow-diag-final-and') -> 'list[Link]'"
+ },
+ "symmetrize_many": {
+  "function": "(fwd: 'Sequence[Sequence[Link]]', inv: 'Sequence[Sequence[Link]]', src_lengths: 'Sequence[int]', tgt_lengths: 'Sequence[int]', method: 'str' = 'grow-diag-final-and') -> 'list[list[Link]]'"
+ },
+ "train": {
+  "function": "(src: 'TextSource', tgt: 'TextSource', threads: 'int' = 0, *, max_len: 'int' = 100, callback: 'Callable[[Progress], None] | None' = None, metric: 'str | None' = None, theta: 'float | None' = None, solver: 'str | None' = None, normalize: 'bool | None' = None, granularity: 'str' = 'word', count_mode: 'str' = 'binary', bpe_min_freq: 'int' = 2, boundary: 'str' = 'marked', candidates: 'str | None' = None, src_fertility: 'int | None' = None, tgt_fertility: 'int | None' = None, budget: 'float | None' = None, penalty: 'float | None' = None, alpha: 'float | None' = None, lam: 'float | None' = None, lazy: 'bool | None' = None, weights: 'str | None' = None, word_caps: 'str | None' = None, token_select: 'str | None' = None, max_states: 'int | None' = None, llr_cutoff: 'float | None' = None, positional: 'bool | None' = None, ties: 'str | None' = None, feedback: 'str | None' = None, fb_solver: 'str | None' = None, fb_theta: 'float | None' = None, fb_normalize: 'bool | None' = None, fb_from: 'str | None' = None, first_token_select: 'str | None' = None, diag_prior: 'float | None' = None) -> 'Model'"
+ }
+}

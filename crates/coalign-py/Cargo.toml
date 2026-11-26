@@ -1,0 +1,19 @@
+[package]
+name = "coalign-py"
+description = "Python bindings for coalign"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lib]
+name = "_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+coalign = { path = "../coalign" }
+swa-common = { path = "../swa-common" }
+rayon = "1.12.0"
+pyo3 = { version = "0.30", features = ["extension-module", "abi3-py39"] }
